@@ -29,5 +29,3 @@ This project demonstrates a responsive website with an interactive navigation me
 - HTML5
 - CSS3
 - JavaScript
-
-## Project Structure
