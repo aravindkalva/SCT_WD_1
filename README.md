@@ -2,6 +2,10 @@
 
 A modern and responsive landing page created using HTML, CSS, and JavaScript.
 
+## Live Demo
+
+https://aravindkalva.github.io/SCT_WD_1/
+
 ## Project Overview
 
 This project demonstrates a responsive website with an interactive navigation menu. The navigation bar remains fixed at the top of the page and changes its style when the user scrolls. It also includes hover effects and a mobile-friendly menu.
